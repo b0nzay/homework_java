@@ -1,0 +1,6 @@
+target
+.git
+.idea
+.maven-cache
+.env
+*.iml
